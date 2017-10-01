@@ -1,3 +1,3 @@
 Welcome to the DDS wiki!
 
-DDS is distributed data storage service.
+YobiBase is data storage distributed service.
